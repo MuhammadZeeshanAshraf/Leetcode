@@ -1,6 +1,7 @@
 
 
 
+import utils.session
 def binarySearch(arr, targetVal):
     min = 0
     max = len(arr) - 1
