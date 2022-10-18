@@ -1,5 +1,6 @@
 #!/bin/python3
 
+import utils.session
 class Fibo:
 	"""
 	either create a Fibo object or call the generate
